@@ -3,7 +3,7 @@ Welcome to the QCBot *Installation & Setup* wiki page! In this guide, you will l
 > [!IMPORTANT]
 > Here, we will install and run QCBot **locally** on a computer. This implies that whenever your machine is shut down, the bot will go offline too. For more information, please read the warning at the [bottom of this page](https://github.com/Antasma245/QCBot/wiki/Installation-%26-Setup/_edit#step-9-get-the-bot-running).
 
-## Step 1: Install Node.js
+# Step 1: Install Node.js
 
 In order to use QCBot, you will need to download and install [Node.js](https://nodejs.org/), a JavaScript runtime environment. Originally, JavaScript was a language that only worked on web browsers. However, the Node.js runtime can be used to run it outside of a web browser, e.g. locally on your computer or remotely on a virtual machine (VM).
 
@@ -14,11 +14,11 @@ There are many ways of installing Node.js, but if you are on Windows or macOS, I
 > [!TIP]
 > You can choose to download either the latest `Current` version, which contains the most recent features, or the latest `LTS` (long term support) version, which has been tested for longer and is highly stable. You can pick whichever you want, but QCBot works perfectly fine with the `LTS` version (QCBot has been developed and tested on `v20.13.1` of Node.js).
 
-## Step 2: Set up a Discord bot application
+# Step 2: Set up a Discord bot application
 
 For this step, you can follow the [discord.js guide](https://discordjs.guide/preparations/setting-up-a-bot-application.html). Carefully save the bot token as you will need it later.
 
-## Step 3: Add the bot to your server
+# Step 3: Add the bot to your server
 
 To add a custom bot to your server, you will need an OAuth2 URL. To obtain one, you can either:
 
@@ -30,7 +30,7 @@ To add a custom bot to your server, you will need an OAuth2 URL. To obtain one, 
 
 Next, paste your OAuth2 URL in a web browser where you are logged in to your Discord account and confirm you want to add the application to your server. It will now be added to the server you selected and will wear a special *integration-managed* role containing all the permissions it needs to operate. To ensure the bot can properly function, please place its special role **ABOVE** the ones it needs to give/remove from your members.
 
-## Step 4: Download the latest version of the bot's code
+# Step 4: Download the latest version of the bot's code
 
 Here, you can choose between two methods:
 
@@ -39,11 +39,11 @@ Here, you can choose between two methods:
 
 You can also use these methods on your own fork of the repository (do not forget to adjust the links accordingly). [Learn more about forks](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks)
 
-## Step 5: Grab a template of the `.env` file
+# Step 5: Grab a template of the `.env` file
 
 On the main page of the repository, under `Releases`, go to `template.env` (or click [here](https://github.com/Antasma245/QCBot/releases/tag/template) for quick access) and follow the instructions listed there. Once you have obtained and renamed the file, place it in the main directory of the bot's code (where the `index.js` file is located).
 
-## Step 6: Edit the `.env` file
+# Step 6: Edit the `.env` file
 
 Open the `.env` file in a text editor and replace the placeholders with the necessary information. If you do not have the option to copy user/role/channel IDs on your Discord, [follow this link](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID).
 
@@ -58,7 +58,7 @@ Open the `.env` file in a text editor and replace the placeholders with the nece
 * `LOGS_CHANNEL_ID_HERE`: **Optional** (erase the whole line if you do not want the bot to log certain actions). The ID of the channel where the bot will log certain actions, such as submissions approvals and rejections.
 * `DEMO_KEY`: **Optional** (leave as DEMO_KEY if you do not have one). Your API key for https://api.nasa.gov.
 
-## Step 7: Install dependencies
+# Step 7: Install dependencies
 
 In the main directory of the bot's code, open a terminal, type `npm install` and press enter. Wait for all packages to be installed. If the installation was successfull, you shoud see a message like this in the terminal:
 
@@ -71,7 +71,7 @@ X packages are looking for funding
 found 0 vulnerabilities
 ```
 
-## Step 8: Deploy the bot's commands
+# Step 8: Deploy the bot's commands
 
 In the same terminal, type `node deploy-commands.js` and press enter. If the deployment was successfull, you shoud see a message like this in the terminal:
 
@@ -79,7 +79,7 @@ In the same terminal, type `node deploy-commands.js` and press enter. If the dep
 [INFO] Successfully reloaded X application (/) commands.
 ```
 
-## Step 9: Get the bot running!
+# Step 9: Get the bot running!
 
 In the same terminal, type `node index.js` and press enter. A message like this should then appear in the terminal:
 
@@ -94,12 +94,3 @@ If you see this message, congratulations! Your bot is now running and ready to u
 > * **Only run your bot when you are using your computer:** This option is free and the easiest to set up, but can be unconvenient for people who live in different time zones or who do not have the same working hours as you. Additionally, keeping your computer powered and running 24/7 is **NOT** recommended.
 > * **Run your bot from a personal server:** If you already posess/have access to a server that's permanently operating, you can try adding QCBot to it. In its current state, QCBot does not consume a lot of resources under normal operation conditions.
 > * **Rent a virtual machine:** Plenty of companies offer hosting options or access to virtual machines (VMs) at a reasonable price. If you go for this, make sure to choose a solution that fits your needs.
-
-# Special thanks
-[@RayTracerGC](https://github.com/RayTracerGC)
-
-[@Eddycrack864](https://github.com/Eddycrack864)
-
-[@SleepyYui](https://github.com/SleepyYui)
-
-[@AIHubCentral](https://github.com/AIHubCentral)

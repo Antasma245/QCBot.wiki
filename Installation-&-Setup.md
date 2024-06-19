@@ -1,14 +1,13 @@
-# Installation & Setup
 Welcome to the QCBot *Installation & Setup* wiki page! In this guide, you will learn how to set up QCBot for your own Discord server!
 
 > [!IMPORTANT]
-> Here, we will install and run QCBot **locally** on a computer. This implies that whenever your machine is shut down, the bot will go offline too. For more information, please read the warning at the [bottom of this page](PLACEHOLDER).
+> Here, we will install and run QCBot **locally** on a computer. This implies that whenever your machine is shut down, the bot will go offline too. For more information, please read the warning at the [bottom of this page](https://github.com/Antasma245/QCBot/wiki/Installation-%26-Setup/_edit#step-9-get-the-bot-running).
 
 ## Step 1: Install Node.js
 
 In order to use QCBot, you will need to download and install [Node.js](https://nodejs.org/), a JavaScript runtime environment. Originally, JavaScript was a language that only worked on web browsers. However, the Node.js runtime can be used to run it outside of a web browser, e.g. locally on your computer or remotely on a virtual machine (VM).
 
-Firstly, to check if Node.js is already installed on your computer, open a terminal, type `node --version` and press enter. If it outputs a version number equal or superior to `16.11.0`	<sup>[1](https://discordjs.guide/preparations/#installing-node-js)</sup>, you can directly go to [Step 2](PLACEHOLDER). Else, follow the steps below.
+Firstly, to check if Node.js is already installed on your computer, open a terminal, type `node --version` and press enter. If it outputs a version number equal or superior to `16.11.0`	<sup>[1](https://discordjs.guide/preparations/#installing-node-js)</sup>, you can directly go to [Step 2](https://github.com/Antasma245/QCBot/wiki/Installation-&-Setup#step-2-set-up-a-discord-bot-application). Else, follow the steps below.
 
 There are many ways of installing Node.js, but if you are on Windows or macOS, I recommend using the [Prebuilt Installer](https://nodejs.org/en/download/prebuilt-installer) for a simple and straightforward installation. Simply download the correct installer for your OS, open it and follow its steps.
 
@@ -48,8 +47,8 @@ On the main page of the repository, under `Releases`, go to `template.env` (or c
 
 Open the `.env` file in a text editor and replace the placeholders with the necessary information. If you do not have the option to copy user/role/channel IDs on your Discord, [follow this link](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID).
 
-* `BOT_TOKEN_HERE`: The bot token obtained at [Step 2](PLACEHOLDER).
-* `BOT_CLIENT_ID_HERE`: The ID of your application. You can obtain it by following the instructions in parentheses in [Step 3-2](PLACEHOLDER).
+* `BOT_TOKEN_HERE`: The bot token obtained at [Step 2](https://github.com/Antasma245/QCBot/wiki/Installation-&-Setup#step-2-set-up-a-discord-bot-application).
+* `BOT_CLIENT_ID_HERE`: The ID of your application. You can obtain it by following the instructions in parentheses in [Step 3-2](https://github.com/Antasma245/QCBot/wiki/Installation-&-Setup#step-3-add-the-bot-to-your-server).
 * `BOT_ADMIN_ID_HERE`: The ID of the user responsible for managing the bot. It will be used to grant this user exclusive access to sensitive commands.
 * `CONTROLLER_ROLE_ID_HERE`: The ID of the role that grants access to reviewing submissions with the bot.
 * `GRANTED_ROLE_ID_HERE`: The ID of the role that is granted to an applicant when their submission is approved.

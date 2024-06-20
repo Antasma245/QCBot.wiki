@@ -1,11 +1,8 @@
 Welcome to the QCBot *Commands Reference* wiki page! In this guide, you will learn what the different slash commands of QCBot do and how it looks like using them.
 
-> [!NOTE]
-> The different commands will be presented as follow: `/command-name [required-parameter] <optional-parameter>`
-
 # Submissions-related commands
 
-## `/submit [model-name] [technology] [extraction] [epochs] [link] [image] [demo] <note>`
+## `/submit`
 
 Submit a voice model for validation to get a special role.
 
@@ -18,13 +15,13 @@ Submit a voice model for validation to get a special role.
 * `link` (string): The Huggingface link of the model.
 * `image` (attachment): An image file that represents the model.
 * `demo` (attachment): An audio file containing a demo of the model.
-* `note` (string): A note.
+* `note` (string): Optional. A note.
 
 ### How it looks like
 
 ![submit](https://github.com/Antasma245/QCBot/assets/144015963/7acb410e-3d76-4173-97fa-86c04dd011b5)
 
-## `/queue [submission-id]`
+## `/queue`
 
 Check a submission's number in queue.
 
@@ -36,7 +33,7 @@ Check a submission's number in queue.
 
 ![queue](https://github.com/Antasma245/QCBot/assets/144015963/5108a98e-2b22-4bd3-8d65-2d934389e7ca)
 
-## `/cancel [submission-id]`
+## `/cancel`
 
 Cancel a submission.
 
@@ -72,14 +69,14 @@ None.
 
 ![checkplus](https://github.com/Antasma245/QCBot/assets/144015963/81d21fa4-b0d6-4532-9262-5610eacb5305)
 
-## `/approve [submission-id] <comment>`
+## `/approve`
 
 Approve a submission.
 
 ### Parameters
 
 * `submission-id` (integer): The ID of a submission that's awaiting to be reviewed.
-* `comment` (string): A comment.
+* `comment` (string): Optional. A comment.
 
 ### How it looks like
 
@@ -87,7 +84,7 @@ Approve a submission.
 
 ![approve2](https://github.com/Antasma245/QCBot/assets/144015963/03547772-a520-4901-ba91-e86a021c468c)
 
-## `/reject [submission-id] [reason]`
+## `/reject`
 
 Reject a submission.
 
@@ -102,7 +99,7 @@ Reject a submission.
 
 ![reject2](https://github.com/Antasma245/QCBot/assets/144015963/bec34340-6e26-4e82-a548-a62acf08de9d)
 
-## `/role [action] [role] [target-user] [reason]`
+## `/role`
 
 Manage special roles.
 
@@ -131,7 +128,7 @@ None.
 
 ![activity](https://github.com/Antasma245/QCBot/assets/144015963/1067a07a-3b9f-4b73-9727-d0d7fd2c7c88)
 
-## `/cleardata [table]`
+## `/cleardata`
 
 Clear a table.
 
@@ -169,33 +166,33 @@ None.
 
 ![about](https://github.com/Antasma245/QCBot/assets/144015963/2c498eca-b957-4848-a780-12562eae033a)
 
-## `/config <status> <activity-type> <activity-name> <nickname> <avatar>`
+## `/config`
 
 Customize the bot further.
 
 ### Parameters
 
-* `status` (string): The bot's new status.
-* `activity-type` (string): The type of the bot's new activity.
-* `activity-name` (string): The name of the bot's new activity.
-* `nickname` (string): The bot's new nickname.
-* `avatar` (attachment): The bot's new avatar.
+* `status` (string): Optional. The bot's new status.
+* `activity-type` (string): Optional. The type of the bot's new activity.
+* `activity-name` (string): Optional. The name of the bot's new activity.
+* `nickname` (string): Optional. The bot's new nickname.
+* `avatar` (attachment): Optional. The bot's new avatar.
 
 ### How it looks like
 
 ![config](https://github.com/Antasma245/QCBot/assets/144015963/9c38fa2c-9629-47b6-b438-8ba50c77565a)
 
-## `/say [text] <target-id> <ping-reply> <add-reaction> <edit>`
+## `/say`
 
 Make the bot say something.
 
 ### Parameters
 
 * `text` (string): The text to send as the bot.
-* `target-id` (string): The ID of a message.
-* `ping-reply` (boolean): Whether to ping the target author.
-* `add-reaction` (boolean): Whether to react to the target.
-* `edit` (boolean): Whether to edit the target.
+* `target-id` (string): Optional. The ID of a message.
+* `ping-reply` (boolean): Optional. Whether to ping the target author.
+* `add-reaction` (boolean): Optional. Whether to react to the target.
+* `edit` (boolean): Optional. Whether to edit the target.
 
 ### How it looks like
 

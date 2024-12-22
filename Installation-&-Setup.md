@@ -87,7 +87,7 @@ In the same terminal, type `node index.js` and press enter. A message like this 
 [INFO] Bot ready! Logged in as X.
 ```
 
-If you see this message, congratulations! Your bot is now running and ready to use in your server. If not, you can try reading the error message and seeing what went wrong. Reminder: for most cases, internet is your best friend! If you do not manage to fix the problem or need some help, feel free to stop by the [Issues](https://github.com/Antasma245/QCBot/issues) tab and let me know!
+If you see this message, congratulations! Your bot is now running and ready to use in your server. If not, you can try reading the error message and seeing what went wrong. Reminder: for most cases, internet is your best friend!
 
 > [!WARNING]
 > If you close the terminal window or shut down your computer, your bot will also go offline. You will then have to re-open a terminal in the main directory of the bot's code and run `node index.js` again. If you want your bot to be permanently running, consider the following options:
